@@ -1,0 +1,11 @@
+Какие фото из вашего архива использованы:
+img/wash-hall.webp <- photos/8.webp
+img/wash-bay.webp <- photos/27.webp
+img/wash-box.webp <- photos/25.webp
+img/building-gates.webp <- photos/4.webp
+img/tyre-equipment.webp <- photos/22.webp
+img/lounge-coffee.webp <- photos/19.webp
+img/reception.webp <- photos/20.webp
+img/self-service.webp <- photos/14.webp
+img/facade.webp <- photos/17.webp
+img/equipment.webp <- photos/11.webp
